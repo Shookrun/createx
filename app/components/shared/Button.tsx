@@ -1,7 +1,13 @@
 import Link from "next/link";
 import React from "react";
 
-const Button = ({bg,text}) => {
+
+interface ButtonProps {
+  bg:boolean,
+  text:string
+}
+
+const Button: React.FC<ButtonProps> = ({bg,text}) => {
   return <Link
 
   style={{

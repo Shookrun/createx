@@ -1,0 +1,55 @@
+{
+  "categories": [
+    {
+      "id": 0,
+      "name": "Women`s",
+      "img": "/women.png"
+    },
+    {
+      "id": 1,
+      "name": "Men`s",
+      "img": "/men.png"
+    },
+    {
+      "id": 2,
+      "name": "Kid`s",
+      "img": "/kid.png"
+    }
+  ],
+  "women": [
+    {
+      "id": 0,
+      "title": "Metal bridge sunglasses",
+      "price": "$89.95",
+      "rating": 1,
+      "img":"/metal.jpg",
+      "color": "red",
+      "review": "12",
+      "details": "Id habitant tempor aliquam vulputate enim velit tincidunt sed. Urna sed facilisis nulla feugiat amet venenatis. Id suspendisse ut quis tellus aliquam pellentesque neque, semper donec."
+    }
+  ],
+  "men": [
+    {
+      "id": 0,
+      "title": "Black and white sport cap",
+      "price": "$18.15",
+      "rating": 3,
+      "img":"/cap.png",
+      "color": "black",
+      "review": "21",
+      "details": "Urna sed facilisis nulla feugiat amet venenatis. Id suspendisse ut quis tellus aliquam pellentesque neque, semper donec."
+    }
+  ],
+  "kids": [
+    {
+      "id": 0,
+      "title": "Green baby romper",
+      "price": "$89.95",
+      "img":"/cloth.png",
+      "rating": 5,
+      "color": "green",
+      "review": "12",
+      "details": "Id habitant tempor aliquam vulputate enim velit tincidunt sed. Urna sed facilisis nulla feugiat amet venenatis. Id suspendisse ut quis tellus aliquam pellentesque neque, semper donec."
+    }
+  ]
+}
